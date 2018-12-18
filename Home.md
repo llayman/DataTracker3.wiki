@@ -1,3 +1,3 @@
-Welcome to the DataTracker3 wiki!
+# Linux environment prep
 
-`sudo apt install build-essential qtcreator qt5-default`
+`sudo apt install build-essential qtcreator qt5-default libgl1-mesa-dev`
